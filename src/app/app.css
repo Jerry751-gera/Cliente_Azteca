@@ -1,0 +1,5 @@
+button.btn-primary {
+  margin-top: 0.3rem;
+  min-width: 100px; /* Ajusta ancho mínimo para que no se vea muy pequeño */
+}
+
